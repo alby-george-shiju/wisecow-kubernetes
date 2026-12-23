@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: albydockerhub/wisecow:v1
+          image: albydockerhub/wisecow:latest
 
           ports:
             - containerPort: 4499
