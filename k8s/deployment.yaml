@@ -1,0 +1,34 @@
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: wisecow
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: wisecow
+
+  template:
+    metadata:
+      labels:
+        app: wisecow
+
+    spec:
+      containers:
+        - name: wisecow
+          image: albydockerhub/wisecow:v1
+
+          ports:
+            - containerPort: 4499
+
+          resources:
+            requests:
+              cpu: 100m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
