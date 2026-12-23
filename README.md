@@ -38,3 +38,7 @@ The certificate is self-signed, so browsers show a warning.
 
 ### Application in the browser
 <img width="1920" height="999" alt="Screenshot_20261223_131342" src="https://github.com/user-attachments/assets/890672ee-d842-4003-9029-7cf350985175" />
+
+## Problem Statement 2: Scripts
+    ./scripts/system_health.sh        # CPU, memory, disk and process alerts
+    ./scripts/app_health.sh [URL]     # UP or DOWN from the HTTP status code
