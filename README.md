@@ -42,3 +42,7 @@ The certificate is self-signed, so browsers show a warning.
 ## Problem Statement 2: Scripts
     ./scripts/system_health.sh        # CPU, memory, disk and process alerts
     ./scripts/app_health.sh [URL]     # UP or DOWN from the HTTP status code
+
+### Health check script output
+<img width="1920" height="333" alt="Screenshot_20261223_154001" src="https://github.com/user-attachments/assets/0e3c495b-5b5b-47c8-a276-3e624d9fb93b" />
+
