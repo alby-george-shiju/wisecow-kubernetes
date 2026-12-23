@@ -25,3 +25,16 @@ Add the output of `minikube ip` to /etc/hosts as `<ip> wisecow.local`, then:
     curl -k https://wisecow.local
 
 The certificate is self-signed, so browsers show a warning.
+
+
+## Screenshots
+
+
+### CI/CD pipeline
+<img width="1920" height="997" alt="Screenshot_20261223_131158" src="https://github.com/user-attachments/assets/9c0449d5-f337-4d36-beb1-e5181619a2b0" />
+
+### Kubernetes resources and HTTPS test
+<img width="1044" height="440" alt="Screenshot_20261223_131300" src="https://github.com/user-attachments/assets/68e7b425-b6f0-46a5-8700-316c14c83072" />
+
+### Application in the browser
+<img width="1920" height="999" alt="Screenshot_20261223_131342" src="https://github.com/user-attachments/assets/890672ee-d842-4003-9029-7cf350985175" />
